@@ -1,0 +1,15 @@
+# 60s African Savannah Lion & Cub Sunrise Short
+
+**PixVerse V7** · Stories & 60s Films · 1280x720 · 23fps · 60s · 16:9 · Native Audio · Zero Watermark
+
+[![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/savannah-lion-father-cub-60s/poster-71e41f7af6213d71.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/savannah-lion-father-cub-60s/video-b4a8e38628d8d093.webm)
+
+**Creator / Source:** [PixVerse Official · 2026-12-15](https://pixverse.ai/en/model/pixverse-v7) · [Source 1](https://pixverse.ai/en/model/pixverse-v7) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+
+**Prompt Verification:** Prompt not publicly shared (not reverse-engineered)
+
+## Prompt
+
+> **Prompt not publicly shared.** The creator or official showcase published the video without releasing the exact original prompt text. BeatAPI intentionally leaves this section blank rather than reverse-engineering unverified text.
+
+Creator and PixVerse rights apply. [Back to PixVerse V7 Gallery](../README.md) · [Attribution & License](../LICENSE.md)
