@@ -1,6 +1,6 @@
 # 30s Warehouse Secret Agent Energy-Wave Fight (1080p, 1 Ref Image)
 
-**PixVerse V7** · Action & One-Take Camera · 1920x1080 · 24fps · 30s · 16:9 · Native Audio · Zero Watermark
+**PixVerse V7** · Action & One-Take Camera · Source 1920x1080 · 24fps · 30s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/warehouse-secret-agent-energy-fight/poster-39c3c8dbc4d1814e.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/warehouse-secret-agent-energy-fight/video-cea817c7a8790476.webm)
 

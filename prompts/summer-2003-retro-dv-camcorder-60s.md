@@ -1,6 +1,6 @@
 # 60s Summer 2003 Retro Japanese DV Camcorder Diary (1080p)
 
-**PixVerse V7** · Stories & 60s Films · 1920x1080 · 30fps · 60s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Stories & 60s Films · Source 1920x1080 · 30fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/summer-2003-retro-dv-camcorder-60s/poster-c3f2dfd4a7ee52ac.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/summer-2003-retro-dv-camcorder-60s/video-483013b82109f40f.webm)
 

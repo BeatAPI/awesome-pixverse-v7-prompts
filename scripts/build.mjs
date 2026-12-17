@@ -63,7 +63,7 @@ for (const c of cases) {
   const metaLine = [
     `**${c.modelTag}**`,
     c.category,
-    `${c.resolution} · ${c.fps}fps · ${c.duration} · ${c.aspectRatio}`,
+    `Source ${c.resolution} · ${c.fps}fps · ${c.duration} · ${c.aspectRatio} (WebM preview ≤1280px)`,
     c.hasNativeAudio ? 'Native Audio' : 'Silent',
     c.watermarkFree ? 'Zero Watermark' : 'Output Badge Present',
   ].join(' · ');
@@ -93,15 +93,17 @@ function card(c, zh) {
   const watchTarget = galleryLive
     ? tracked(`https://beatapi.io/prompts/pixverse-v7/${c.slug}`, zh ? 'zh-card-watch' : 'en-card-watch')
     : c.videoUrl;
-  const promptBadge = c.hasOriginalPrompt
-    ? (zh ? '原词' : 'Prompt')
-    : (zh ? '未公开原词' : 'No Prompt');
+  const promptBadge = c.promptDisclosure === 'verbatim-original'
+    ? (zh ? '逐字原词' : 'Verbatim')
+    : c.promptDisclosure === 'official-adapted-brief'
+      ? (zh ? '官方改编词' : 'Adapted Brief')
+      : (zh ? '未公开原词' : 'No Prompt');
   return [
     '<td width="33%" valign="top">',
     `<a href="${html(watchTarget)}"><img src="${html(c.mediaUrl)}" alt="${title}" width="100%" /></a><br>`,
     `<a href="${detail}"><strong>${title}</strong></a><br>`,
-    `<a href="${html(c.source.url)}">${html(c.author)}</a> · <a href="${detail}">${promptBadge}</a> · <a href="${html(c.videoUrl)}">${zh ? '原片' : 'Video'}</a><br>`,
-    `<sub>${[c.resolution, c.duration, c.aspectRatio, c.watermarkFree ? (zh ? '无水印' : 'Clean') : 'V7'].map(html).join(' · ')}</sub>`,
+    `<a href="${html(c.source.url)}">${html(c.author)}</a> · <a href="${detail}">${promptBadge}</a> · <a href="${html(c.videoUrl)}">${zh ? 'WebM预览' : 'WebM'}</a><br>`,
+    `<sub>${[(zh ? '原片 ' : 'Src ') + c.resolution, c.duration, c.aspectRatio, c.watermarkFree ? (zh ? '无水印' : 'Clean') : 'V7'].map(html).join(' · ')}</sub>`,
     '</td>',
   ].join('\n');
 }
@@ -134,9 +136,13 @@ for (const [lang, file] of [['en', 'README.md'], ['zh', 'README.zh-CN.md']]) {
     .map(({ id, labels, entries }) => `[${labels[idx]} (${entries.length})](#gallery-${id})`)
     .join(' · ');
 
+  const verbatimCount = cases.filter((c) => c.promptDisclosure === 'verbatim-original').length;
+  const briefCount = cases.filter((c) => c.promptDisclosure === 'official-adapted-brief').length;
+  const undisclosedCount = cases.length - verbatimCount - briefCount;
+
   const intro = zh
-    ? `精选 **${cases.length}** 条经逐帧核验的真实 **PixVerse V7** 视频作品与提示词画廊（含 4K/2K/1080p 连续 60 秒成片、0.1 秒级时间轴控制、多模态参考与原生音画同步），每条均标注原作者、原始出处与提示词披露状态（未公开原词绝不逆推补写），由 [BeatAPI](${tracked(apiUrl, 'zh-intro')}) 维护。`
-    : `Curated gallery of **${cases.length}** frame-verified **PixVerse V7** video showcases and prompts (4K/2K/1080p up to 60s single-pass generation, 0.1s timestamp cues, multi-reference control, and native audio), strictly attributed to original creators with transparent prompt disclosure, maintained by [BeatAPI](${tracked(apiUrl, 'en-intro')}).`;
+    ? `精选 **${cases.length}** 条经逐帧核验的真实 **PixVerse V7** 视频作品画廊（**${verbatimCount}** 条原作者逐字原词 + **${briefCount}** 条官方 V7 Preview 改编提示词 Brief + **${undisclosedCount}** 条未公开原词；卡片标注原片分辨率，在线播放为自托管 ≤1280px 原声 WebM 预览），由 [BeatAPI](${tracked(apiUrl, 'zh-intro')}) 维护。`
+    : `Curated gallery of **${cases.length}** frame-verified **PixVerse V7** video showcases (**${verbatimCount}** verbatim creator prompts + **${briefCount}** official V7 Preview adapted briefs + **${undisclosedCount}** undisclosed; cards show source master resolution with self-hosted ≤1280px native-audio WebM previews), maintained by [BeatAPI](${tracked(apiUrl, 'en-intro')}).`;
 
   const footerDetails = zh
     ? [

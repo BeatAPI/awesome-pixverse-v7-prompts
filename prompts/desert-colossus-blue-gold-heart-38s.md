@@ -1,6 +1,6 @@
 # 38s Desert Megastructure & Glowing Blue-Gold Heart (0.1s Timing)
 
-**PixVerse V7** · Stories & 60s Films · 1920x1080 · 24fps · 38s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Stories & 60s Films · Source 1920x1080 · 24fps · 38s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/desert-colossus-blue-gold-heart-38s/poster-2d1412b2a4a5d630.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/desert-colossus-blue-gold-heart-38s/video-bee3a38dc1574420.webm)
 

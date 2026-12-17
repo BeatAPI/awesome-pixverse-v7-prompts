@@ -1,6 +1,6 @@
 # 3D Swordsman vs Cracked Celadon Fire Beast (4K 60fps)
 
-**PixVerse V7** · 3D, Anime & Stop-Motion · 3840x2160 · 60fps · 25s · 16:9 · Native Audio · Zero Watermark
+**PixVerse V7** · 3D, Anime & Stop-Motion · Source 3840x2160 · 60fps · 25s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/celadon-porcelain-beast-swordsman-4k/poster-6d57e8a1d8558820.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/celadon-porcelain-beast-swordsman-4k/video-f711176f740e140d.webm)
 

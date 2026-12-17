@@ -1,6 +1,6 @@
 # 60s Tabby Cat Christmas Special (10 Images + 2 Audios + 1 Video Ref)
 
-**PixVerse V7** · Multilingual Speech & Foley · 1280x720 · 24fps · 60s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Multilingual Speech & Foley · Source 1280x720 · 24fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/tabby-cat-christmas-special-60s/poster-f5ab64ab0cae43ff.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/tabby-cat-christmas-special-60s/video-ff5f5b4c2ec54d7a.webm)
 

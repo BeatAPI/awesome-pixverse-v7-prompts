@@ -1,6 +1,6 @@
 # 60s Ancient Chinese Epic Cavalry & Arrow-Rain Battle (4K Scope)
 
-**PixVerse V7** · Stories & 60s Films · 3840x1620 · 24fps · 60s · 21:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Stories & 60s Films · Source 3840x1620 · 24fps · 60s · 21:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/ancient-chinese-epic-battle-60s-4k/poster-950b8b60a26d1bab.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/ancient-chinese-epic-battle-60s-4k/video-f456b5cd230234cf.webm)
 

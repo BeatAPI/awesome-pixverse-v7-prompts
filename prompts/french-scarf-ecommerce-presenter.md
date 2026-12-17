@@ -1,6 +1,6 @@
 # Native French Knit Scarf E-Commerce Presentation (Lip-Sync)
 
-**PixVerse V7 Preview** · Multilingual Speech & Foley · 720x1280 · 24fps · 14s · 9:16 · Native Audio · Zero Watermark
+**PixVerse V7 Preview** · Multilingual Speech & Foley · Source 720x1280 · 24fps · 14s · 9:16 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/french-scarf-ecommerce-presenter/poster-c88e3649266a2bab.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/french-scarf-ecommerce-presenter/video-04bc9ecc94d8634b.webm)
 

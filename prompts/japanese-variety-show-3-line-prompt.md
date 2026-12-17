@@ -1,6 +1,6 @@
 # 15s Japanese Variety Show Challenge (3-Line Minimalist Prompt)
 
-**PixVerse V7** · Multilingual Speech & Foley · 1280x720 · 24fps · 15s · 16:9 · Native Audio · Zero Watermark
+**PixVerse V7** · Multilingual Speech & Foley · Source 1280x720 · 24fps · 15s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/japanese-variety-show-3-line-prompt/poster-2eb704e4aa16dda8.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/japanese-variety-show-3-line-prompt/video-940786117c1170d0.webm)
 

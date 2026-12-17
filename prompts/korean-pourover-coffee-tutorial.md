@@ -1,6 +1,6 @@
 # Native Korean Pour-Over Coffee Barista Tutorial
 
-**PixVerse V7 Preview** · Multilingual Speech & Foley · 720x1280 · 24fps · 14s · 9:16 · Native Audio · Zero Watermark
+**PixVerse V7 Preview** · Multilingual Speech & Foley · Source 720x1280 · 24fps · 14s · 9:16 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/korean-pourover-coffee-tutorial/poster-e155110bc266f841.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/korean-pourover-coffee-tutorial/video-a1ad52dcf1b1ba36.webm)
 

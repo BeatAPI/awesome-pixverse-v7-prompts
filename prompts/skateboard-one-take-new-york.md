@@ -1,6 +1,6 @@
 # 30s New York Street Skateboard One-Take Tracking (1080p)
 
-**PixVerse V7 Preview** · Action & One-Take Camera · 1920x1080 · 24fps · 30s · 16:9 · Native Audio · Zero Watermark
+**PixVerse V7 Preview** · Action & One-Take Camera · Source 1920x1080 · 24fps · 30s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/skateboard-one-take-new-york/poster-bbd5313fe7df301d.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/skateboard-one-take-new-york/video-9344fb222a7a8bde.webm)
 

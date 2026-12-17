@@ -1,6 +1,6 @@
 # 35s Mediterranean Urban Downhill MTB Race with Twist Ending (8 Refs)
 
-**PixVerse V7** · Action & One-Take Camera · 1280x720 · 24fps · 35s · 16:9 · Native Audio · Zero Watermark
+**PixVerse V7** · Action & One-Take Camera · Source 1280x720 · 24fps · 35s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/mediterranean-urban-downhill-twist-35s/poster-8a3e613af61c4c5d.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/mediterranean-urban-downhill-twist-35s/video-a7c5d559ae626c57.webm)
 

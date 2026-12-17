@@ -1,6 +1,6 @@
 # Neon Street Dancer Shifting Across Live-Action, Comic & Collage (1080p)
 
-**PixVerse V7** · Music Videos & Multi-Style · 1920x1080 · 60fps · 17s · 16:9 · Native Audio · Zero Watermark
+**PixVerse V7** · Music Videos & Multi-Style · Source 1920x1080 · 60fps · 17s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/neon-street-dancer-multi-style-1080p/poster-de3f1498d0ab9983.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/neon-street-dancer-multi-style-1080p/video-f10168f533c4cdd4.webm)
 

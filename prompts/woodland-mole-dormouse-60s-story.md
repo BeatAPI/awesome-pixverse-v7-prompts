@@ -1,6 +1,6 @@
 # 60s Eight-Shot Woodland Adventure (Mole & Dormouse)
 
-**PixVerse V7 Preview** · Stories & 60s Films · 1280x720 · 24fps · 60s · 16:9 · Native Audio · Zero Watermark
+**PixVerse V7 Preview** · Stories & 60s Films · Source 1280x720 · 24fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/woodland-mole-dormouse-60s-story/poster-ed6b4346168b21fb.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/woodland-mole-dormouse-60s-story/video-8224034213c56998.webm)
 

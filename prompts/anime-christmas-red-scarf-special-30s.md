@@ -1,6 +1,6 @@
 # 30s Winter City Anime Christmas Red-Scarf Gift Special
 
-**PixVerse V7** · 3D, Anime & Stop-Motion · 1920x1080 · 30fps · 30s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · 3D, Anime & Stop-Motion · Source 1920x1080 · 30fps · 30s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/anime-christmas-red-scarf-special-30s/poster-144188e1fec38905.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/anime-christmas-red-scarf-special-30s/video-32348d2ea58587f0.webm)
 

@@ -1,6 +1,6 @@
 # 60s 28-Character Christmas House Party Stress Test (30 Reference Images)
 
-**PixVerse V7** · 3D, Anime & Stop-Motion · 1280x720 · 24fps · 60s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · 3D, Anime & Stop-Motion · Source 1280x720 · 24fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/30-ref-images-christmas-house-party-60s/poster-7818086d61c24e99.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/30-ref-images-christmas-house-party-60s/video-107438967ec03bc0.webm)
 

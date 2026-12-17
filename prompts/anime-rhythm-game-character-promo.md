@@ -1,6 +1,6 @@
 # 30s Anime Rhythm-Game Character Promo with On-Screen UI Cues
 
-**PixVerse V7 Preview** · 3D, Anime & Stop-Motion · 1280x720 · 30fps · 30s · 16:9 · Native Audio · Zero Watermark
+**PixVerse V7 Preview** · 3D, Anime & Stop-Motion · Source 1280x720 · 30fps · 30s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/anime-rhythm-game-character-promo/poster-533cab4f65642d7f.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/anime-rhythm-game-character-promo/video-431cc2119ae17b4b.webm)
 

@@ -1,6 +1,6 @@
 # 45s Gravity-Flip Snow Globe Twist Short (8 Reference Images, 4K)
 
-**PixVerse V7** · Stories & 60s Films · 3844x2160 · 30fps · 45s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Stories & 60s Films · Source 3844x2160 · 30fps · 45s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/snow-globe-gravity-flip-45s-4k/poster-a9281b4ddba460c5.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/snow-globe-gravity-flip-45s-4k/video-019b8340426e4843.webm)
 

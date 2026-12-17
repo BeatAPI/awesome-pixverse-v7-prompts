@@ -1,6 +1,6 @@
 # 58s Pocket-Watch Multiverse Adventure: Study to Desert Sandworm
 
-**PixVerse V7** · Stories & 60s Films · 1920x1080 · 30fps · 58s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Stories & 60s Films · Source 1920x1080 · 30fps · 58s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/pocket-watch-multiverse-boy-58s/poster-86b4398b35410a0b.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/pocket-watch-multiverse-boy-58s/video-96162a04d7d87f6a.webm)
 

@@ -1,6 +1,6 @@
 # 15s Pink-and-Black Graffiti Anime Character Music Video (1 Ref Image + Audio)
 
-**PixVerse V7** · Music Videos & Multi-Style · 1920x1080 · 30fps · 15s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Music Videos & Multi-Style · Source 1920x1080 · 30fps · 15s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/pink-ink-graffiti-anime-mv-15s/poster-067fbd6ddd96a605.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/pink-ink-graffiti-anime-mv-15s/video-a74e7898c6842430.webm)
 

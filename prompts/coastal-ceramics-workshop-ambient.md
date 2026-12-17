@@ -1,6 +1,6 @@
 # Coastal Ceramics Workshop Continuous 35mm Shot (Clean Foley Only)
 
-**PixVerse V7** · Multilingual Speech & Foley · 1280x720 · 24fps · 6s · 16:9 · Native Audio · Zero Watermark
+**PixVerse V7** · Multilingual Speech & Foley · Source 1280x720 · 24fps · 6s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/coastal-ceramics-workshop-ambient/poster-3c49f48249be1bd3.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/coastal-ceramics-workshop-ambient/video-5161e211dc44cd50.webm)
 

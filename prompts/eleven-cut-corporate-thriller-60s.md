@@ -1,6 +1,6 @@
 # 60s 11-Cut Modern Corporate & Night-City Drama Short
 
-**PixVerse V7** · Stories & 60s Films · 1920x1080 · 24fps · 60s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Stories & 60s Films · Source 1920x1080 · 24fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/eleven-cut-corporate-thriller-60s/poster-755de91bfeb863e2.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/eleven-cut-corporate-thriller-60s/video-d151b2b16807b498.webm)
 

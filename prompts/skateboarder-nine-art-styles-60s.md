@@ -1,6 +1,6 @@
 # 60s Skateboarder Morphing Through 9 Art Styles (Ukiyo-e to Cyber Grid)
 
-**PixVerse V7** · Music Videos & Multi-Style · 1920x1080 · 24fps · 60s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Music Videos & Multi-Style · Source 1920x1080 · 24fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/skateboarder-nine-art-styles-60s/poster-8fb1fb4a0d0790fd.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/skateboarder-nine-art-styles-60s/video-7accf3416b0e752f.webm)
 

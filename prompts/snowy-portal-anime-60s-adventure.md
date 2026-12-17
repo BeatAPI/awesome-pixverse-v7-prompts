@@ -1,6 +1,6 @@
 # 60s Snowy Fantasy Portal Anime Adventure
 
-**PixVerse V7** · 3D, Anime & Stop-Motion · 1280x720 · 24fps · 60s · 16:9 · Native Audio · Zero Watermark
+**PixVerse V7** · 3D, Anime & Stop-Motion · Source 1280x720 · 24fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/snowy-portal-anime-60s-adventure/poster-f778c26c5b29df92.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/snowy-portal-anime-60s-adventure/video-bbc1c5e9862fa1b3.webm)
 

@@ -1,6 +1,6 @@
 # 60s Giant-Perspective Christmas Miniature Commercial (4 Ref Images)
 
-**PixVerse V7** · Ads, Product & VFX Swap · 1920x1080 · 24fps · 60s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Ads, Product & VFX Swap · Source 1920x1080 · 24fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/christmas-giant-window-miniature-60s/poster-5565a93bf5a895f9.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/christmas-giant-window-miniature-60s/video-877e7d79c369eaad.webm)
 

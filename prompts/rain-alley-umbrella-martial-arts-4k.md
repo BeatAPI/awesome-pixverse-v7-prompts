@@ -1,6 +1,6 @@
 # 30s Hong Kong Rain-Alley Umbrella Combat (4K, 1 Ref Image)
 
-**PixVerse V7** · Action & One-Take Camera · 3840x2160 · 60fps · 30s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Action & One-Take Camera · Source 3840x2160 · 60fps · 30s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/rain-alley-umbrella-martial-arts-4k/poster-94fe0a0260520bcd.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/rain-alley-umbrella-martial-arts-4k/video-03f927ba9e6d8a6e.webm)
 

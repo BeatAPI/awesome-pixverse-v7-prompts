@@ -1,6 +1,6 @@
 # Stop-Motion Sky Whale Town & Cloud Cable-Car Adventure (2K)
 
-**PixVerse V7** · 3D, Anime & Stop-Motion · 2560x1440 · 24fps · 30s · 16:9 · Native Audio · Zero Watermark
+**PixVerse V7** · 3D, Anime & Stop-Motion · Source 2560x1440 · 24fps · 30s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/floating-whale-town-cable-car-2k/poster-f3df497c195f1d64.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/floating-whale-town-cable-car-2k/video-e852d12af341c302.webm)
 

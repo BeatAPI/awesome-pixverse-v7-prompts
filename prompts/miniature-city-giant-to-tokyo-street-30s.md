@@ -1,6 +1,6 @@
 # 30s Toy-City Giant Transition to Natural Japanese Street Portrait
 
-**PixVerse V7** · Music Videos & Multi-Style · 1920x1080 · 24fps · 30s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Music Videos & Multi-Style · Source 1920x1080 · 24fps · 30s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/miniature-city-giant-to-tokyo-street-30s/poster-0105b8b46652a302.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/miniature-city-giant-to-tokyo-street-30s/video-8d088205670e49df.webm)
 

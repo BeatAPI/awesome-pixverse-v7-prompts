@@ -1,6 +1,6 @@
 # 33s Multi-Style Visual Anthology: Realism, Paper-Cut, Space & Painting
 
-**PixVerse V7** · Music Videos & Multi-Style · 1920x1080 · 30fps · 33s · 16:9 · Native Audio · Output Badge Present
+**PixVerse V7** · Music Videos & Multi-Style · Source 1920x1080 · 30fps · 33s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/one-idea-multi-style-collage-33s/poster-7b06d14dd85ffb6e.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/one-idea-multi-style-collage-33s/video-4419841dbdcbc4e1.webm)
 
