@@ -1,6 +1,6 @@
 # 60s Tactile Art Sequence: Brush Ink, Glass Arches, Loom & Portrait Frame
 
-**PixVerse V7** · Music Videos & Multi-Style · Source 1920x1080 · 30fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
+**PixVerse V7** · Music Videos & Multi-Style · Source master 1920x1080 · Web preview 1280x720 WebM · 30fps · 60s · 16:9 · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/ink-glass-weaving-art-installation-60s/poster-87bf8e235b7d4bc7.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/ink-glass-weaving-art-installation-60s/video-f2aa92fa3d90e25e.webm)
 

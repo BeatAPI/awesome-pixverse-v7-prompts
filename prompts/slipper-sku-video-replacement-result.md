@@ -1,6 +1,6 @@
 # E-Commerce Slipper Product Swap in Existing Footage (V7 Result)
 
-**PixVerse V7 Preview** · Ads, Product & VFX Swap · Source 480x854 · 24fps · 15s · 9:16 (WebM preview ≤1280px) · Native Audio · Zero Watermark
+**PixVerse V7 Preview** · Ads, Product & VFX Swap · Source master 480x854 · Web preview 480x854 WebM · 24fps · 15s · 9:16 · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/slipper-sku-video-replacement-result/poster-f538eaab23ac5937.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/slipper-sku-video-replacement-result/video-b39f6eac44bf41c3.webm)
 

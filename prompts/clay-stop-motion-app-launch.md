@@ -1,6 +1,6 @@
 # 30s Handcrafted Clay Stop-Motion App Launch Story
 
-**PixVerse V7 Preview** · 3D, Anime & Stop-Motion · Source 1280x720 · 24fps · 30s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
+**PixVerse V7 Preview** · 3D, Anime & Stop-Motion · Source master 1280x720 · Web preview 1280x720 WebM · 24fps · 30s · 16:9 · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/clay-stop-motion-app-launch/poster-a25000711835e486.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/clay-stop-motion-app-launch/video-a047e66635a05846.webm)
 

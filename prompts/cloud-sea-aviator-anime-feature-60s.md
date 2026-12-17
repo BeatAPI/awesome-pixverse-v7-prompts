@@ -1,6 +1,6 @@
 # 60s Hand-Painted Cloud-Sea Aviator Animated Feature Sequence
 
-**PixVerse V7** · 3D, Anime & Stop-Motion · Source 1920x1080 · 30fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
+**PixVerse V7** · 3D, Anime & Stop-Motion · Source master 1920x1080 · Web preview 1280x720 WebM · 30fps · 60s · 16:9 · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/cloud-sea-aviator-anime-feature-60s/poster-3992eba91ca0d430.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/cloud-sea-aviator-anime-feature-60s/video-5c35b80ad94476f6.webm)
 

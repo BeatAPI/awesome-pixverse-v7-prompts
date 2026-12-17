@@ -1,6 +1,6 @@
 # Miniature Boy Rafting Down Waterfall Chased by Giant Ant (4K)
 
-**PixVerse V7** · 3D, Anime & Stop-Motion · Source 3840x2160 · 30fps · 29s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
+**PixVerse V7** · 3D, Anime & Stop-Motion · Source master 3840x2160 · Web preview 1280x720 WebM · 30fps · 29s · 16:9 · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/miniature-boy-giant-ant-waterfall-4k/poster-50f24c73f8e327ee.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/miniature-boy-giant-ant-waterfall-4k/video-810291df51c19c1f.webm)
 

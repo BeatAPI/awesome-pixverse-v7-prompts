@@ -1,6 +1,6 @@
 # 30s Beat-Synced 5-Dancer MV in Disused Industrial Station
 
-**PixVerse V7 Preview** · Music Videos & Multi-Style · Source 1280x720 · 24fps · 30s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
+**PixVerse V7 Preview** · Music Videos & Multi-Style · Source master 1280x720 · Web preview 1280x720 WebM · 24fps · 30s · 16:9 · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/timed-dance-mv-industrial-station/poster-c11bf13462be673d.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/timed-dance-mv-industrial-station/video-f4e39bdf74d6e2bc.webm)
 

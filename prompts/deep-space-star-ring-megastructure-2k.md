@@ -1,6 +1,6 @@
 # 63s Deep-Space Star-Ring Megastructure Sci-Fi Short (2K)
 
-**PixVerse V7** · Stories & 60s Films · Source 2560x1440 · 24fps · 63s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
+**PixVerse V7** · Stories & 60s Films · Source master 2560x1440 · Web preview 1280x720 WebM · 24fps · 63s · 16:9 · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/deep-space-star-ring-megastructure-2k/poster-0e3e9d1018636584.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/deep-space-star-ring-megastructure-2k/video-1f4eb5fdf63f5cff.webm)
 

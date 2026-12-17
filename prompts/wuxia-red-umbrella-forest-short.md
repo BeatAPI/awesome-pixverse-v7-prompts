@@ -1,6 +1,6 @@
 # 3D Wuxia Heroine & Red Oil-Paper Umbrella Action Short
 
-**PixVerse V7 Preview** · Action & One-Take Camera · Source 1920x1072 · 24fps · 15s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
+**PixVerse V7 Preview** · Action & One-Take Camera · Source master 1920x1072 · Web preview 1280x714 WebM · 24fps · 15s · 16:9 · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/wuxia-red-umbrella-forest-short/poster-3dcc042baa04ba14.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/wuxia-red-umbrella-forest-short/video-9bae3beae7028d9e.webm)
 

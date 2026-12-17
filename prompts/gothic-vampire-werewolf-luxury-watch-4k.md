@@ -1,6 +1,6 @@
 # Gothic Blood-Moon Vampire & Werewolf Luxury Watch Commercial (4K)
 
-**PixVerse V7** · Ads, Product & VFX Swap · Source 3840x2160 · 60fps · 21s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
+**PixVerse V7** · Ads, Product & VFX Swap · Source master 3840x2160 · Web preview 1280x720 WebM · 60fps · 21s · 16:9 · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/gothic-vampire-werewolf-luxury-watch-4k/poster-fef62bd9b0450735.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/gothic-vampire-werewolf-luxury-watch-4k/video-45f7b542d1795656.webm)
 

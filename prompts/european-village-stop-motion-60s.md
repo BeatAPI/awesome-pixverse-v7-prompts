@@ -1,6 +1,6 @@
 # 60s European Cobblestone Village Dusk Stop-Motion Short
 
-**PixVerse V7** · 3D, Anime & Stop-Motion · Source 1920x1080 · 30fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
+**PixVerse V7** · 3D, Anime & Stop-Motion · Source master 1920x1080 · Web preview 1280x720 WebM · 30fps · 60s · 16:9 · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/european-village-stop-motion-60s/poster-ff5780b399d3acd7.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/european-village-stop-motion-60s/video-f498ab2b2d6cd4e5.webm)
 

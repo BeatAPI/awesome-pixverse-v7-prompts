@@ -1,6 +1,6 @@
 # 21s Action Camera Commercial: Night Pier, Desert Moto & Free-Diving
 
-**PixVerse V7** · Ads, Product & VFX Swap · Source 1920x1080 · 24fps · 21s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
+**PixVerse V7** · Ads, Product & VFX Swap · Source master 1920x1080 · Web preview 1280x720 WebM · 24fps · 21s · 16:9 · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/action-camera-extreme-sports-ad-21s/poster-35961ff0849d036c.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/action-camera-extreme-sports-ad-21s/video-7eff455f47eb67f8.webm)
 

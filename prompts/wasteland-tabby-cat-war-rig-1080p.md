@@ -1,6 +1,6 @@
 # Wasteland Tabby Cat Driving Armored Rig Over Exploding Canyon Bridge
 
-**PixVerse V7** · Action & One-Take Camera · Source 1920x1080 · 24fps · 41s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
+**PixVerse V7** · Action & One-Take Camera · Source master 1920x1080 · Web preview 1280x720 WebM · 24fps · 41s · 16:9 · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/wasteland-tabby-cat-war-rig-1080p/poster-c57cde7bfebd8bf7.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/wasteland-tabby-cat-war-rig-1080p/video-54e349dbfb7fed01.webm)
 

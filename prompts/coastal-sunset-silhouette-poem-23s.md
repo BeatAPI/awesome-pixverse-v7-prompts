@@ -1,6 +1,6 @@
 # 23s Golden-Hour Coastal Silhouette & Cliffside Sunset Study
 
-**PixVerse V7** · Stories & 60s Films · Source 1680x1260 · 24fps · 23s · 4:3 (WebM preview ≤1280px) · Native Audio · Output Badge Present
+**PixVerse V7** · Stories & 60s Films · Source master 1680x1260 · Web preview 1280x960 WebM · 24fps · 23s · 4:3 · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/coastal-sunset-silhouette-poem-23s/poster-44306ef0e57583ec.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/coastal-sunset-silhouette-poem-23s/video-7c3942e7a66ef0af.webm)
 

@@ -1,6 +1,6 @@
 # 60s Charcoal Bird Sketches Coming Alive at Midnight
 
-**PixVerse V7** · 3D, Anime & Stop-Motion · Source 1280x720 · 24fps · 60s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
+**PixVerse V7** · 3D, Anime & Stop-Motion · Source master 1280x720 · Web preview 1280x720 WebM · 24fps · 60s · 16:9 · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/365-bird-sketches-midnight-animation-60s/poster-a48f3c855183b154.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/365-bird-sketches-midnight-animation-60s/video-1f1a29506b457087.webm)
 

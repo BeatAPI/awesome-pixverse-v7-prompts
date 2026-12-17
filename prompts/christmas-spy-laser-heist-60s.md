@@ -1,6 +1,6 @@
 # 60s Tuxedo Spy Laser-Vault Christmas Heist Short (Zero Watermark)
 
-**PixVerse V7** · Action & One-Take Camera · Source 1280x720 · 24fps · 71s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
+**PixVerse V7** · Action & One-Take Camera · Source master 1280x720 · Web preview 1280x720 WebM · 24fps · 71s · 16:9 · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/christmas-spy-laser-heist-60s/poster-dfb13d954a063f5d.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/christmas-spy-laser-heist-60s/video-c6658e042dc4db12.webm)
 

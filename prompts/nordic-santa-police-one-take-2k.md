@@ -1,6 +1,6 @@
 # 30s Unbroken 2K Smartphone One-Take: Nordic Traffic Cop vs Santa
 
-**PixVerse V7** · Action & One-Take Camera · Source 2560x1440 · 24fps · 30s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
+**PixVerse V7** · Action & One-Take Camera · Source master 2560x1440 · Web preview 1280x720 WebM · 24fps · 30s · 16:9 · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/nordic-santa-police-one-take-2k/poster-efa7c172c016768f.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/nordic-santa-police-one-take-2k/video-3b66e5fead1a3488.webm)
 

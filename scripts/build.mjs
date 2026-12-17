@@ -63,7 +63,7 @@ for (const c of cases) {
   const metaLine = [
     `**${c.modelTag}**`,
     c.category,
-    `Source ${c.resolution} · ${c.fps}fps · ${c.duration} · ${c.aspectRatio} (WebM preview ≤1280px)`,
+    `Source master ${c.resolution} · Web preview ${c.previewResolution || '≤1280px'} WebM · ${c.fps}fps · ${c.duration} · ${c.aspectRatio}`,
     c.hasNativeAudio ? 'Native Audio' : 'Silent',
     c.watermarkFree ? 'Zero Watermark' : 'Output Badge Present',
   ].join(' · ');

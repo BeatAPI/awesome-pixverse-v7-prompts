@@ -1,6 +1,6 @@
 # Dark Fantasy Gothic Armor & Crimson Heart Transformation (4K 60fps)
 
-**PixVerse V7** · 3D, Anime & Stop-Motion · Source 3840x2160 · 60fps · 28s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
+**PixVerse V7** · 3D, Anime & Stop-Motion · Source master 3840x2160 · Web preview 1280x720 WebM · 60fps · 28s · 16:9 · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/dark-fantasy-crimson-heart-armor-4k/poster-a6975094e8889034.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/dark-fantasy-crimson-heart-armor-4k/video-b0cb85f93f932e18.webm)
 

@@ -1,6 +1,6 @@
 # 45s Shiba Inu Rocket Jet Flying Through Sunset Clouds
 
-**PixVerse V7** · 3D, Anime & Stop-Motion · Source 1280x720 · 24fps · 45s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
+**PixVerse V7** · 3D, Anime & Stop-Motion · Source master 1280x720 · Web preview 1280x720 WebM · 24fps · 45s · 16:9 · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/shiba-inu-jet-clouds-45s/poster-0f5168d3df0fb48e.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/shiba-inu-jet-clouds-45s/video-ee62af85d47c0a4a.webm)
 

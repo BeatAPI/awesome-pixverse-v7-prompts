@@ -1,6 +1,6 @@
 # Wireless Headphones Urban Fashion Commercial (1080p)
 
-**PixVerse V7** · Ads, Product & VFX Swap · Source 1920x1080 · 24fps · 30s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
+**PixVerse V7** · Ads, Product & VFX Swap · Source master 1920x1080 · Web preview 1280x720 WebM · 24fps · 30s · 16:9 · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/headphone-fashion-product-ad/poster-ada6d2332f8ccef1.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/headphone-fashion-product-ad/video-81e5ad60581496a0.webm)
 

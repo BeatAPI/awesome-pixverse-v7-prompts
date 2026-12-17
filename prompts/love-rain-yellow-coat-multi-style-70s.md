@@ -1,6 +1,6 @@
 # 70s Multi-Style Rain Anthology: Clay, Watercolor, Anime & Neon Chameleon
 
-**PixVerse V7** · Music Videos & Multi-Style · Source 1920x1080 · 30fps · 70s · 16:9 (WebM preview ≤1280px) · Native Audio · Output Badge Present
+**PixVerse V7** · Music Videos & Multi-Style · Source master 1920x1080 · Web preview 1280x720 WebM · 30fps · 70s · 16:9 · Native Audio · Output Badge Present
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/love-rain-yellow-coat-multi-style-70s/poster-9b0f20b69c2fbca6.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/love-rain-yellow-coat-multi-style-70s/video-8b896cdd6ef3b130.webm)
 

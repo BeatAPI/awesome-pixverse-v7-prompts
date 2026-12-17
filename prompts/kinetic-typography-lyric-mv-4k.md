@@ -1,6 +1,6 @@
 # Kinetic Typography & Mixed-Media Pop Lyric MV (4K 60fps)
 
-**PixVerse V7** · Music Videos & Multi-Style · Source 3840x2160 · 60fps · 19s · 16:9 (WebM preview ≤1280px) · Native Audio · Zero Watermark
+**PixVerse V7** · Music Videos & Multi-Style · Source master 3840x2160 · Web preview 1280x720 WebM · 60fps · 19s · 16:9 · Native Audio · Zero Watermark
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/kinetic-typography-lyric-mv-4k/poster-03227185de84be2f.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/kinetic-typography-lyric-mv-4k/video-9b51a7c310e8165e.webm)
 
