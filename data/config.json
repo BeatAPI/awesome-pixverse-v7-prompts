@@ -4,7 +4,7 @@
   "galleryLive": false,
   "apiUrl": "https://beatapi.io/pixverse-v7-api",
   "blogUrl": "https://beatapi.io/blog/what-is-pixverse-v7",
-  "docsUrl": "https://docs.beatapi.io/api-reference/video-api/pixverse-v7",
+  "docsUrl": "https://beatapi.io/docs/api-reference/video-api/pixverse-v7",
   "categories": {
     "action-motion": ["Action & One-Take Camera", "动作与一镜到底运镜"],
     "cinematic-stories": ["Stories & 60s Films", "60 秒叙事与电影短片"],
