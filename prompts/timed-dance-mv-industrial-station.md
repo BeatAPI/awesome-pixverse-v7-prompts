@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/timed-dance-mv-industrial-station/poster-c11bf13462be673d.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/timed-dance-mv-industrial-station/video-f4e39bdf74d6e2bc.webm)
 
-**Creator / Source:** [PixVerse Official · 2026-12-13](https://pixverse.ai/en/blog/pixverse-v7-prompt-guide) · [Source 1](https://pixverse.ai/en/blog/pixverse-v7-prompt-guide) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [PixVerse Official · 2026-12-13](https://pixverse.ai/en/blog/pixverse-v7-prompt-guide) · [Source 1](https://pixverse.ai/en/blog/pixverse-v7-prompt-guide) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Official PixVerse V7 Preview adapted prompt brief
 

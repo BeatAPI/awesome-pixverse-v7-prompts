@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/christmas-giant-window-miniature-60s/poster-5565a93bf5a895f9.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/christmas-giant-window-miniature-60s/video-877e7d79c369eaad.webm)
 
-**Creator / Source:** [@Stellakjbk · 2026-12-15](https://x.com/Stellakjbk/status/2132675733717950867) · [Source 1](https://x.com/Stellakjbk/status/2132675733717950867) · [Source 2](https://x.com/Stellakjbk/status/2132676078330318966) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@Stellakjbk · 2026-12-15](https://x.com/Stellakjbk/status/2132675733717950867) · [Source 1](https://x.com/Stellakjbk/status/2132675733717950867) · [Source 2](https://x.com/Stellakjbk/status/2132676078330318966) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Verbatim original prompt
 

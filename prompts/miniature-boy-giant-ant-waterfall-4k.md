@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/miniature-boy-giant-ant-waterfall-4k/poster-50f24c73f8e327ee.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/miniature-boy-giant-ant-waterfall-4k/video-810291df51c19c1f.webm)
 
-**Creator / Source:** [PixVerse Official (via @ChrisHKAI) · 2026-12-15](https://x.com/ChrisHKAI/status/2132664440407359504) · [Source 1](https://x.com/ChrisHKAI/status/2132664440407359504) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [PixVerse Official (via @ChrisHKAI) · 2026-12-15](https://x.com/ChrisHKAI/status/2132664440407359504) · [Source 1](https://x.com/ChrisHKAI/status/2132664440407359504) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Prompt not publicly shared (not reverse-engineered)
 

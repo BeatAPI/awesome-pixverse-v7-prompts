@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/pink-ink-graffiti-anime-mv-15s/poster-067fbd6ddd96a605.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/pink-ink-graffiti-anime-mv-15s/video-a74e7898c6842430.webm)
 
-**Creator / Source:** [@PixVerse_JP · 2026-12-16](https://x.com/PixVerse_JP/status/2133147668730024252) · [Source 1](https://x.com/PixVerse_JP/status/2133147668730024252) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@PixVerse_JP · 2026-12-16](https://x.com/PixVerse_JP/status/2133147668730024252) · [Source 1](https://x.com/PixVerse_JP/status/2133147668730024252) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Prompt not publicly shared (not reverse-engineered)
 

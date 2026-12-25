@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/deep-space-star-ring-megastructure-2k/poster-0e3e9d1018636584.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/deep-space-star-ring-megastructure-2k/video-1f4eb5fdf63f5cff.webm)
 
-**Creator / Source:** [@AllaAisling · 2026-12-16](https://x.com/AllaAisling/status/2133343217357619383) · [Source 1](https://x.com/AllaAisling/status/2133343217357619383) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@AllaAisling · 2026-12-16](https://x.com/AllaAisling/status/2133343217357619383) · [Source 1](https://x.com/AllaAisling/status/2133343217357619383) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Prompt not publicly shared (not reverse-engineered)
 

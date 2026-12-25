@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/skiing-santa-snowman-comedy-30s/poster-ec786e1771238dbb.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/skiing-santa-snowman-comedy-30s/video-4141ad5587991d01.webm)
 
-**Creator / Source:** [@takamasa045 · 2026-12-15](https://x.com/takamasa045/status/2132686049126355297) · [Source 1](https://x.com/takamasa045/status/2132686049126355297) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@takamasa045 · 2026-12-15](https://x.com/takamasa045/status/2132686049126355297) · [Source 1](https://x.com/takamasa045/status/2132686049126355297) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Prompt not publicly shared (not reverse-engineered)
 

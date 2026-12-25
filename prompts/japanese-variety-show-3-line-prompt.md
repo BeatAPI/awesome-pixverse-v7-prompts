@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/japanese-variety-show-3-line-prompt/poster-2eb704e4aa16dda8.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/japanese-variety-show-3-line-prompt/video-940786117c1170d0.webm)
 
-**Creator / Source:** [@YUNTJP · 2026-12-15](https://x.com/YUNTJP/status/2132904246681145480) · [Source 1](https://x.com/YUNTJP/status/2132904246681145480) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@YUNTJP · 2026-12-15](https://x.com/YUNTJP/status/2132904246681145480) · [Source 1](https://x.com/YUNTJP/status/2132904246681145480) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Verbatim original prompt
 

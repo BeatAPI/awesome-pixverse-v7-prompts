@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/mediterranean-urban-downhill-twist-35s/poster-8a3e613af61c4c5d.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/mediterranean-urban-downhill-twist-35s/video-a7c5d559ae626c57.webm)
 
-**Creator / Source:** [@aura_uniiiii · 2026-12-15](https://x.com/aura_uniiiii/status/2132678110386827583) · [Source 1](https://x.com/aura_uniiiii/status/2132678110386827583) · [Source 2](https://x.com/aura_uniiiii/status/2132678317958697373) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@aura_uniiiii · 2026-12-15](https://x.com/aura_uniiiii/status/2132678110386827583) · [Source 1](https://x.com/aura_uniiiii/status/2132678110386827583) · [Source 2](https://x.com/aura_uniiiii/status/2132678317958697373) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Verbatim original prompt
 

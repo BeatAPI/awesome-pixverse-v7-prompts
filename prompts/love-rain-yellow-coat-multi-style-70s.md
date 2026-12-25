@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/love-rain-yellow-coat-multi-style-70s/poster-9b0f20b69c2fbca6.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/love-rain-yellow-coat-multi-style-70s/video-8b896cdd6ef3b130.webm)
 
-**Creator / Source:** [@MaxCasu · 2026-12-16](https://x.com/MaxCasu/status/2133293800827273466) · [Source 1](https://x.com/MaxCasu/status/2133293800827273466) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@MaxCasu · 2026-12-16](https://x.com/MaxCasu/status/2133293800827273466) · [Source 1](https://x.com/MaxCasu/status/2133293800827273466) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Prompt not publicly shared (not reverse-engineered)
 
