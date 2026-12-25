@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/anime-christmas-red-scarf-special-30s/poster-144188e1fec38905.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/anime-christmas-red-scarf-special-30s/video-32348d2ea58587f0.webm)
 
-**Creator / Source:** [@PixVerse · 2026-12-16](https://x.com/PixVerse/status/2133276063811924230) · [Source 1](https://x.com/PixVerse/status/2133276063811924230) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@PixVerse · 2026-12-16](https://x.com/PixVerse/status/2133276063811924230) · [Source 1](https://x.com/PixVerse/status/2133276063811924230) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Prompt not publicly shared (not reverse-engineered)
 

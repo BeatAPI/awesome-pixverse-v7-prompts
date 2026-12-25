@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/ancient-chinese-epic-battle-60s-4k/poster-950b8b60a26d1bab.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/ancient-chinese-epic-battle-60s-4k/video-f456b5cd230234cf.webm)
 
-**Creator / Source:** [@XChatScout · 2026-12-15](https://x.com/XChatScout/status/2132713259589677431) · [Source 1](https://x.com/XChatScout/status/2132713259589677431) · [Source 2](https://x.com/XChatScout/status/2132713472152760492) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@XChatScout · 2026-12-15](https://x.com/XChatScout/status/2132713259589677431) · [Source 1](https://x.com/XChatScout/status/2132713259589677431) · [Source 2](https://x.com/XChatScout/status/2132713472152760492) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Verbatim original prompt
 

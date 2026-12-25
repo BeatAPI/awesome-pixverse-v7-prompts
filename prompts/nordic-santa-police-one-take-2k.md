@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/nordic-santa-police-one-take-2k/poster-efa7c172c016768f.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/nordic-santa-police-one-take-2k/video-3b66e5fead1a3488.webm)
 
-**Creator / Source:** [@GeekCatX · 2026-12-15](https://x.com/GeekCatX/status/2132696037156614483) · [Source 1](https://x.com/GeekCatX/status/2132696037156614483) · [Source 2](https://x.com/GeekCatX/status/2132696495933759939) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@GeekCatX · 2026-12-15](https://x.com/GeekCatX/status/2132696037156614483) · [Source 1](https://x.com/GeekCatX/status/2132696037156614483) · [Source 2](https://x.com/GeekCatX/status/2132696495933759939) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Verbatim original prompt
 

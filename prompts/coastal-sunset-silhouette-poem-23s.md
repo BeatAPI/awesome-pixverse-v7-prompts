@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/coastal-sunset-silhouette-poem-23s/poster-44306ef0e57583ec.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/coastal-sunset-silhouette-poem-23s/video-7c3942e7a66ef0af.webm)
 
-**Creator / Source:** [@QAiStudio · 2026-12-15](https://x.com/QAiStudio/status/2132792369023975622) · [Source 1](https://x.com/QAiStudio/status/2132792369023975622) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@QAiStudio · 2026-12-15](https://x.com/QAiStudio/status/2132792369023975622) · [Source 1](https://x.com/QAiStudio/status/2132792369023975622) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Prompt not publicly shared (not reverse-engineered)
 

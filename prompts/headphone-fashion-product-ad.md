@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/headphone-fashion-product-ad/poster-ada6d2332f8ccef1.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/headphone-fashion-product-ad/video-81e5ad60581496a0.webm)
 
-**Creator / Source:** [PixVerse Official · 2026-12-15](https://pixverse.ai/en/model/pixverse-v7) · [Source 1](https://pixverse.ai/en/model/pixverse-v7) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [PixVerse Official · 2026-12-15](https://pixverse.ai/en/model/pixverse-v7) · [Source 1](https://pixverse.ai/en/model/pixverse-v7) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Prompt not publicly shared (not reverse-engineered)
 

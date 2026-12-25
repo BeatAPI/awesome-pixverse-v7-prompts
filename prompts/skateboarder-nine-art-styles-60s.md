@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/skateboarder-nine-art-styles-60s/poster-8fb1fb4a0d0790fd.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/skateboarder-nine-art-styles-60s/video-7accf3416b0e752f.webm)
 
-**Creator / Source:** [@monami_ai01 · 2026-12-15](https://x.com/monami_ai01/status/2132761549840462226) · [Source 1](https://x.com/monami_ai01/status/2132761549840462226) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@monami_ai01 · 2026-12-15](https://x.com/monami_ai01/status/2132761549840462226) · [Source 1](https://x.com/monami_ai01/status/2132761549840462226) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Prompt not publicly shared (not reverse-engineered)
 

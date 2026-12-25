@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/snow-globe-gravity-flip-45s-4k/poster-a9281b4ddba460c5.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/snow-globe-gravity-flip-45s-4k/video-019b8340426e4843.webm)
 
-**Creator / Source:** [@ModengSir · 2026-12-15](https://x.com/ModengSir/status/2132656802135204149) · [Source 1](https://x.com/ModengSir/status/2132656802135204149) · [Source 2](https://x.com/ModengSir/status/2132657167157067806) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@ModengSir · 2026-12-15](https://x.com/ModengSir/status/2132656802135204149) · [Source 1](https://x.com/ModengSir/status/2132656802135204149) · [Source 2](https://x.com/ModengSir/status/2132657167157067806) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Verbatim original prompt
 

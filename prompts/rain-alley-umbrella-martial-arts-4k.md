@@ -4,7 +4,7 @@
 
 [![Preview](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/rain-alley-umbrella-martial-arts-4k/poster-94fe0a0260520bcd.webp)](https://cdn.beatapi.io/prompt-gallery/pixverse-v7/rain-alley-umbrella-martial-arts-4k/video-03f927ba9e6d8a6e.webm)
 
-**Creator / Source:** [@ChatGptAstra · 2026-12-15](https://x.com/ChatGptAstra/status/2132786932635627568) · [Source 1](https://x.com/ChatGptAstra/status/2132786932635627568) · [Source 2](https://x.com/ChatGptAstra/status/2132787264531140666) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
+**Creator / Source:** [@ChatGptAstra · 2026-12-15](https://x.com/ChatGptAstra/status/2132786932635627568) · [Source 1](https://x.com/ChatGptAstra/status/2132786932635627568) · [Source 2](https://x.com/ChatGptAstra/status/2132787264531140666) · [PixVerse V7 API](https://beatapi.io/pixverse-v7-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-pixverse-v7-prompts&utm_content=detail-api)
 
 **Prompt Verification:** Verbatim original prompt
 
